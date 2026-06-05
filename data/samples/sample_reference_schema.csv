@@ -1,0 +1,6 @@
+customer_id,email,full_name,phone,signup_date,country,city,segment,is_active
+C100001,aadhya.bansal60@hotmail.com,Aadhya Bansal,+91-9975715917,2024-07-13,IN,Jaipur,retail,true
+C100002,sai.kumar58@outlook.com,Sai Kumar,+91-7192664861,2025-12-11,IN,Lucknow,enterprise,true
+C100003,rohan.kapoor84@yahoo.com,Rohan Kapoor,+91-9115972102,2025-06-25,IN,Mumbai,retail,true
+C100004,aarav.shah42@hotmail.com,Aarav Shah,+91-9962304809,2025-06-15,IN,Hyderabad,retail,true
+C100005,aadhya.reddy53@rediffmail.com,Aadhya Reddy,+91-7824366332,2024-11-18,IN,Jaipur,retail,false
