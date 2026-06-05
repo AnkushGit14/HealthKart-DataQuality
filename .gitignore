@@ -10,7 +10,7 @@ data/reference/*
 *.db
 *.log
 scratch/
-aaaa.mp4
-aaaa_final.mp4
+*.zip
+*.mp4
 DEMO_SCRIPT.md
 ElevenLabs_*
